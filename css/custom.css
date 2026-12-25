@@ -1,0 +1,78 @@
+
+@import "./custom/fonts.css";
+@import "./custom/homepage.css";
+@import "./custom/navbar.css";
+@import "./custom/contact.css";
+@import "./custom/images.css";
+@import "./custom/featured.css";
+/*@import "./custom/return-to-top.css";*/
+
+
+html {
+    background-color: #eaeaea;
+}
+body {
+    background-color: transparent;
+    animation: fadeIn 0.25s ease-out both;
+    opacity: 0;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+/* Adheres to browsers preferring no motion for user with vestibular motion disorders */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+
+/* Entire webpage max width */
+.container {
+    max-width: 1700px !important;
+}
+/* Reduce the large default .section padding */
+#start > .section {
+    padding-block: clamp(1rem, 1vw, 1rem);
+}
+
+
+/** GENERAL **/
+a:link {
+  text-decoration: none;
+}
+a:visited {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+a:active {
+  text-decoration: underline;
+}
+
+.modular-text img {
+  box-shadow: 0px 0px !important;
+}
+
+
+/** HERO SECTION **/
+.pulse {
+   display: none !important;
+}
+.hero {
+    padding-top: 3.8em !important;
+    padding-bottom: 1rem !important;
+    box-shadow: 0px 10px 25px rgba(90, 90, 90, 0.2)
+}
+.header-fixed .hero {
+    background-position: 50% 33%;
+}
+
+
+/** FOOTER **/
+#footer {
+    background-color: #d1d1d1 !important;
+}
