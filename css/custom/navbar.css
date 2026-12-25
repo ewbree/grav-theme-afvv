@@ -11,8 +11,13 @@
     flex: auto !important;
 }
 .navbar-brand {
+    flex-direction: column;
+    align-items: center;
     font-style: normal;
     font-weight: 300;
+}
+.navbar-brand img {
+    height: 160px; /* Sets the logo height */
 }
 body #header {
     padding: 0.3rem !important;
@@ -20,6 +25,7 @@ body #header {
 
 /* Title part */
 .title {
+    order: -1;
     font-size: 2rem;
     font-weight: 1;
     color: black;
