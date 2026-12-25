@@ -1,25 +1,34 @@
 
-@import "./custom/fonts.css";
-@import "./custom/homepage.css";
-@import "./custom/navbar.css";
-@import "./custom/contact.css";
-@import "./custom/images.css";
-@import "./custom/featured.css";
-/*@import "./custom/return-to-top.css";*/
+/* @import "./custom/fonts.css"; */
+/* @import "./custom/homepage.css"; */
+/* @import "./custom/navbar.css"; */
+/* @import "./custom/contact.css"; */
+/* @import "./custom/images.css"; */
+/* @import "./custom/featured.css"; */
+/* @import "./custom/return-to-top.css"; */
 
+
+/** GLOBAL **/
+/* Controls the width of the entire webpage */
+.container {
+    max-width: 1400px !important;
+}
 
 html {
     background-color: #eaeaea;
 }
+
 body {
     background-color: transparent;
     animation: fadeIn 0.25s ease-out both;
     opacity: 0;
 }
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to   { opacity: 1; }
 }
+
 /* Adheres to browsers preferring no motion for user with vestibular motion disorders */
 @media (prefers-reduced-motion: reduce) {
     body {
@@ -29,17 +38,6 @@ body {
 }
 
 
-/* Entire webpage max width */
-.container {
-    max-width: 1700px !important;
-}
-/* Reduce the large default .section padding */
-#start > .section {
-    padding-block: clamp(1rem, 1vw, 1rem);
-}
-
-
-/** GENERAL **/
 a:link {
   text-decoration: none;
 }
@@ -53,12 +51,16 @@ a:active {
   text-decoration: underline;
 }
 
+
 .modular-text img {
   box-shadow: 0px 0px !important;
 }
 
 
-/** HERO SECTION **/
+
+
+/** HERO RELATED **/
+/** Disables pulsing hero arrow that Hadron adds as well as making it smaller overall. **/
 .pulse {
    display: none !important;
 }
@@ -72,7 +74,72 @@ a:active {
 }
 
 
+
+
+/** Reduce the large default .section padding **/
+#start > .section {
+    padding-block: clamp(1rem, 1vw, 1rem);
+}
+
+
+
+
 /** FOOTER **/
 #footer {
     background-color: #d1d1d1 !important;
+}
+
+
+
+
+/** Side-by-side columns **/
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+}
+
+@media (max-width: 840px) {
+  .two-col {
+    grid-template-columns: 1fr; /* will show one column stacked on mobile devices */
+  }
+}
+
+
+
+
+/** "Inzendingen" related **/
+.inzendingen-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.inzendingen-card {
+    flex: 1 1 220px;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--q2-border-color, #d9d9d9);
+    border-radius: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+.inzendingen-card:hover,
+.inzendingen-card:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+
+.inzendingen-year {
+    margin: 2rem 0 1rem;
+}
+
+
+.inzendingen-type {
+    margin: 1.5rem 0 0.75rem;
+    font-size: 1.2rem;
 }
