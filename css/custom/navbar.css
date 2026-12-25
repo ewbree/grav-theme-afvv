@@ -6,9 +6,15 @@
 }
 .navbar {
     display: inline-flex !important;
+    flex-direction: column; /* Stacks items vertically */
+    align-items: center; /* Then centers them */
 }
 .navbar-section {
-    flex: auto !important;
+    flex: none !important;
+}
+.desktop-menu {
+    flex: none;
+    justify-content: center;
 }
 .navbar-brand {
     flex-direction: column;
