@@ -8,6 +8,7 @@
     display: inline-flex !important;
     flex-direction: column; /* Stacks items vertically */
     align-items: center; /* Then centers them */
+    width: 100%;
 }
 .navbar-section {
     flex: none !important;
