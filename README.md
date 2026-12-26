@@ -89,7 +89,7 @@ automatically shadow the same paths in Hadron and Quark 2.
   `theme_var('hide_title')` instead of the commit's `config.theme.hide_title`, so the Hide
   Title option actually takes effect. After a Hadron update, diff them against
   `user/themes/hadron/templates/` and re-apply those additions if the upstream files changed.
-- `languages/en.yaml` and `languages/de.yaml` are copied from Hadron so the theme settings
+- `languages/en.yaml` is copied from Hadron so the theme settings
   labels resolve in Admin. Without them, the blueprint tabs and fields fall back to
   "Title"/"Label" placeholders.
 - The language switcher is disabled in `afvv.yaml` because the site is
