@@ -11,6 +11,7 @@ streams:
 # The site is light-only. See js/theme-toggle.js for the runtime enforcement.
 theme-mode: light
 accent-color: '#242424'
+page-width: 1500px
 
 header-fixed: true
 header-animated: false

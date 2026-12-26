@@ -9,9 +9,9 @@
 
 
 /** GLOBAL **/
-/* Controls the width of the entire webpage */
+/* Controls the width of the entire webpage (set in Theme Settings → Appearance → Layout) */
 .container {
-    max-width: 1500px !important;
+    max-width: var(--afvv-page-width, 1500px) !important;
 }
 
 html {

@@ -44,6 +44,21 @@ form:
               help: THEME.APPEARANCE.ACCENT_COLOR.HELP
               default: '#242424'
 
+            layout_section:
+              type: section
+              title: THEME.APPEARANCE.LAYOUT.TITLE
+            page-width:
+              type: select
+              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              size: small
+              default: 1500px
+              options:
+                1200px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.NARROW
+                1500px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.DEFAULT
+                1800px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.WIDE
+                full: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.FULL
+
             branding_section:
               type: section
               title: THEME.APPEARANCE.BRANDING.TITLE

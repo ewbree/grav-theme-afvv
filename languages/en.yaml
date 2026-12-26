@@ -260,6 +260,16 @@ THEME:
     ACCENT_COLOR:
       LABEL: Accent Color
       HELP: Tints links and focus rings. Leave blank for the pure monochrome palette.
+    LAYOUT:
+      TITLE: Layout
+      PAGE_WIDTH:
+        LABEL: Page Width
+        HELP: Maximum width of the page content. Choose Full to use the entire browser width.
+        OPTIONS:
+          NARROW: Narrow (1200px)
+          DEFAULT: Default (1500px)
+          WIDE: Wide (1800px)
+          FULL: Full width
     BRANDING:
       TITLE: Branding
       MONOCHROME_LOGO:
