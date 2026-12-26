@@ -18,6 +18,7 @@ class AFVV extends Hadron
     {
         return [
             'onTwigLoader' => ['onTwigLoader', 0],
+            'onAssetsInitialized' => ['onAssetsInitialized', 0],
         ];
     }
 
@@ -28,5 +29,14 @@ class AFVV extends Hadron
         // Expose Hadron's templates as the @hadron namespace.
         $parentThemePath = Grav::instance()['locator']->findResource('themes://hadron');
         $this->grav['twig']->addPath($parentThemePath . DIRECTORY_SEPARATOR . 'templates', 'hadron');
+    }
+
+    public function onAssetsInitialized()
+    {
+        $fullWidth = (bool) $this->config->get('theme.full-width', false);
+        $pageWidth = (int) $this->config->get('theme.page-width', 1500);
+        $width = ($fullWidth || $pageWidth <= 0) ? '100%' : $pageWidth . 'px';
+
+        $this->grav['assets']->addInlineCss(':root { --afvv-page-width: ' . $width . '; }');
     }
 }
