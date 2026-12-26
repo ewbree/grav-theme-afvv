@@ -33,8 +33,9 @@ class AFVV extends Hadron
 
     public function onAssetsInitialized()
     {
-        $pageWidth = (int) $this->config->get('theme.page-width', 0);
-        $width = $pageWidth > 0 ? $pageWidth . 'px' : '100%';
+        $fullWidth = (bool) $this->config->get('theme.full-width', false);
+        $pageWidth = (int) $this->config->get('theme.page-width', 1500);
+        $width = ($fullWidth || $pageWidth <= 0) ? '100%' : $pageWidth . 'px';
 
         $this->grav['assets']->addInlineCss(':root { --afvv-page-width: ' . $width . '; }');
     }

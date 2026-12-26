@@ -262,10 +262,12 @@ THEME:
       HELP: Tints links and focus rings. Leave blank for the pure monochrome palette.
     LAYOUT:
       TITLE: Layout
+      FULL_WIDTH:
+        LABEL: Full Width
+        HELP: When enabled, the page uses the full browser width and ignores Page Width.
       PAGE_WIDTH:
         LABEL: Page Width
-        HELP: Maximum width of the page content, from 800 to 3600 pixels. Leave empty for full browser width.
-        PLACEHOLDER: Full width
+        HELP: Maximum width of the page content, from 800 to 3600 pixels. Ignored when Full Width is enabled.
     BRANDING:
       TITLE: Branding
       MONOCHROME_LOGO:
