@@ -264,12 +264,8 @@ THEME:
       TITLE: Layout
       PAGE_WIDTH:
         LABEL: Page Width
-        HELP: Maximum width of the page content. Choose Full to use the entire browser width.
-        OPTIONS:
-          NARROW: Narrow (1200px)
-          DEFAULT: Default (1500px)
-          WIDE: Wide (1800px)
-          FULL: Full width
+        HELP: Maximum width of the page content, from 800 to 3600 pixels. Leave empty for full browser width.
+        PLACEHOLDER: Full width
     BRANDING:
       TITLE: Branding
       MONOCHROME_LOGO:

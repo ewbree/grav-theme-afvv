@@ -48,16 +48,17 @@ form:
               type: section
               title: THEME.APPEARANCE.LAYOUT.TITLE
             page-width:
-              type: select
+              type: number
               label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
               help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              placeholder: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.PLACEHOLDER
               size: small
-              default: 1500px
-              options:
-                1200px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.NARROW
-                1500px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.DEFAULT
-                1800px: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.WIDE
-                full: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.OPTIONS.FULL
+              append: px
+              default: 1500
+              validate:
+                type: number
+                min: 800
+                max: 3600
 
             branding_section:
               type: section
